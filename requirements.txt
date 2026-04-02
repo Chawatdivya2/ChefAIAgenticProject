@@ -1,0 +1,13 @@
+# requirements.txt
+streamlit>=1.28.0
+groq>=0.4.0
+anthropic>=0.18.0
+langgraph>=0.0.20
+chromadb>=0.4.18
+sqlalchemy>=2.0.0
+pandas>=2.0.0
+pillow>=10.0.0
+python-dotenv>=1.0.0
+reportlab>=4.0.0
+plotly>=5.17.0
+httpx>=0.25.0
